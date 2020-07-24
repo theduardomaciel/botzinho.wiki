@@ -1,7 +1,7 @@
 # !EAD
 ## Sendo o principal sistema do bot, esta seção será a mais longa de toda a documentação.
 
-Acompanhe a seguir, todas as informações deste comando. Lembrando que caso você seja um aluno, as informações necessárias são as gerais.
+Acompanhe a seguir, todas as informações deste comando. Lembrando que caso você seja um aluno, as informações necessárias são somente as gerais.
 
 ### COMANDOS GERAIS:
 Este são os principais comandos do sistema de EAD. Caso você seja somente um aluno, estas são as informações necessárias para você.
