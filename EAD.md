@@ -1,7 +1,7 @@
 # !EAD
-## Sendo o principal comando do bot, esta seção será a mais longa (e provavelmente a única) de toda a documentação, mas CALMA, que depois de ler você só precisará voltar aqui caso se esqueça de algo :)
+## Sendo o principal comando do bot, esta seção será a mais longa de toda a documentação.
 
-Mas, parando de enrolar, vamos ao principal. A seguir estarão os argumentos desse comando. (além de seus dependentes como: !atividade)
+Acompanhe a seguir, todas as informações deste comando:
 
 > **!ead [sem argumentos]:** quando não há argumentos, o bot envia a mensagem com todas as aulas do dia atual.           
 _(Obs.: O dia informado pode aparecer incorreto em alguns momentos. **Isso ocorre porque o comando não foi recarregado**. Para atualizar o comando use `!reload ead`._
