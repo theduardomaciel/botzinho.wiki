@@ -19,11 +19,18 @@ _(Obs.: O status padrão do link das aulas é `Indeterminado...`, ou seja, caso 
 
 ### MODERAÇÃO:
 
-> **!ead offset [valor em horas]:** é responsável por determinar offset de tempo do aviso de aulas. O padrão brasileiro é 0, porém, ao exportar o bot para a nuvem, este offset é de 3 horas.
+> **!ead offset [valor em horas]:** é responsável por determinar offset de tempo do aviso de aulas. O padrão brasileiro é 0, porém, ao exportar o bot para a nuvem, este offset é de 3 horas.                                                                                                           
+Exemplo: `!ead offset 1` [neste caso, o offset seria de: 1 hora]
 
-> **!ead set [número da aula]:** determina o link da aula determinada segundo argumento, sendo, por exemplo, 1, a primeira aula
-
-Exemplo: `!ead set 1 https://zoom.us/algumacoisaae.com`           
+> **!ead set [número da aula]:** determina o link da aula determinada segundo argumento, sendo, por exemplo, 1, a primeira aula                   
+Exemplo: `!ead set 1 https://zoom.us/linkdaaula1.com`                                                                                            
 _(Obs.: A aula 5 é identificada como INTERVALO, ou seja, caso queira mudar os links específicos, ignore a 5a aula e continue a partir da sexta._
 
-> **!ead all [links]:** EM BREVE...
+> **!ead all [links]:** determina vários links de forma seguida.                                                                                  
+Exemplo: `!ead all https://zoom.us/linkdaaula1.com https://zoom.us/linkdaaula2.com https://zoom.us/linkdaaula3.com`                                                                                            
+_(Obs.:Caso haja algum link em falta, ou que é o mesmo para duas aulas (por serem seguidas), será necessário escrever algum texto de placeholder para aquela aula, por exemplo:                                                                                                                            
+`!ead all https://zoom.us/linkdaaula1.com Continuação... https://zoom.us/linkdaaula3.com Indisponível... https://zoom.us/linkdaaula3.com`_
+
+> **!ead [true ou false]:** é responsável por iniciar ou terminar as verificações de novas aulas, assim como permitir ou bloquear a utilização de qualquer comando do sistema de EAD para os alunos.
+
+_(Obs.: O dia informado pode aparecer incorreto em alguns momentos. **Isso ocorre porque o comando não foi recarregado**. Para atualizar o sistema, utilizo o comando `!reload ead`._
