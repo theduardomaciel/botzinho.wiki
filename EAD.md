@@ -13,6 +13,7 @@ _(Obs.: O status padrão do link das aulas é `Indeterminado...`, ou seja, caso 
 
 **Em relação aos diferentes sistemas criados para auxiliar os estudos, temos os seguintes:**
 * Chat Geral: canal destinado ao diálogo dos alunos (provavelmente caótico), em que é possível responder dúvidas, em relação a questões, atividades, trabalhos e provas.
+* Canal de Aulas: canal em que os links são postados pelo BOT. Em um período de 5 minutos antes de cada aula, o BOT envia um aviso com o link da aula a a seguir.
 * Canal de Atividades: neste canal estarão disponíveis as atividades da semana, com sua descrição e prazo de entrega. Dentro desse sistema há também um marcador de realização de atividades, em que você pode marcar caso tenha realizado determinada atividade.
 
 ***
