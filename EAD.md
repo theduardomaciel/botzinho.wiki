@@ -27,7 +27,7 @@ Exemplo: `!ead offset 1` [neste caso, o offset seria de: 1 hora]
 Exemplo: `!ead set 1 https://zoom.us/linkdaaula1.com`                                                                                            
 _(Obs.: A aula 5 é identificada como INTERVALO, ou seja, caso queira mudar os links específicos, ignore a 5a aula e continue a partir da sexta._
 
-> **!ead all [links]:** determina vários links de forma seguida.                                                                                  
+> **!ead all [links]:** determina vários links de forma seguida, separados por um espaço.                                                                                
 Exemplo: `!ead all https://zoom.us/linkdaaula1.com https://zoom.us/linkdaaula2.com https://zoom.us/linkdaaula3.com`                                                                                            
 _(Obs.:Caso haja algum link em falta, ou que é o mesmo para duas aulas (por serem seguidas), será necessário escrever algum texto de placeholder para aquela aula, por exemplo:                                                                                                                            
 `!ead all https://zoom.us/linkdaaula1.com Continuação... https://zoom.us/linkdaaula3.com Indisponível... https://zoom.us/linkdaaula3.com`_
