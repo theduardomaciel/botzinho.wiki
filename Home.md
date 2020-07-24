@@ -13,4 +13,4 @@ Alguns exemplos dos conteúdos disponíveis nesta documentação são os seguint
 
 Mas não se desespere, não vai ser nada tão complicado...
 
-![Kermit dançandinho para animar quem vai ler a documentação.](https://i.pinimg.com/originals/fc/e2/35/fce235abf356e340a772bbaaecb92d1c.gif)
+![Kermit desesperado pela documentação parecer longa e complicada.](https://media1.giphy.com/media/13EOgFTzFfiUM/source.gif)
