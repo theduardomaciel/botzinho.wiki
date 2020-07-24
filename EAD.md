@@ -29,7 +29,7 @@ _(Obs.: A aula 5 é identificada como INTERVALO, ou seja, caso queira mudar os l
 
 > **!ead all [links]:** determina vários links de forma seguida, separados por um espaço.                                                                                
 Exemplo: `!ead all https://zoom.us/linkdaaula1.com https://zoom.us/linkdaaula2.com https://zoom.us/linkdaaula3.com`                                                                                            
-_(Obs.:Caso haja algum link em falta, ou que é o mesmo para duas aulas (por serem seguidas), será necessário escrever algum texto de placeholder para aquela aula, por exemplo:                                                                                                                            
+_(Obs.: Caso haja algum link em falta, ou que é o mesmo para duas aulas (por serem seguidas), será necessário escrever algum texto de placeholder para aquela aula, por exemplo:                                                                                                                            
 `!ead all https://zoom.us/linkdaaula1.com Continuação... https://zoom.us/linkdaaula3.com Indisponível... https://zoom.us/linkdaaula3.com`_
 
 > **!ead [true ou false]:** é responsável por iniciar ou terminar as verificações de novas aulas, assim como permitir ou bloquear a utilização de qualquer comando do sistema de EAD para os alunos.
