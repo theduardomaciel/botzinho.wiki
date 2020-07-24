@@ -33,4 +33,4 @@ _(Obs.:Caso haja algum link em falta, ou que é o mesmo para duas aulas (por ser
 
 > **!ead [true ou false]:** é responsável por iniciar ou terminar as verificações de novas aulas, assim como permitir ou bloquear a utilização de qualquer comando do sistema de EAD para os alunos.
 
-_(Obs.: O dia informado pode aparecer incorreto em alguns momentos. **Isso ocorre porque o comando não foi recarregado**. Para atualizar o sistema, utilizo o comando `!reload ead`._
+_(Obs.: O dia informado pode aparecer incorreto em alguns momentos. **Isso ocorre porque o comando não foi recarregado**. Para atualizar o sistema, utilize o comando `!reload ead`._
