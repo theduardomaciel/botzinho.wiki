@@ -21,7 +21,11 @@ _(Obs.: NÃO SE PODE USAR ESPAÇOS ao determinar o prazo. Palavras em seguida do
 3. **[matéria]:** neste argumento deve estar especificada a descrição da atividade.                                                                   
 _(Obs.: É POSSÍVEL USAR ESPAÇOS neste argumento. Até porque não seria uma descrição se não houvesse alguma frase...)_
 
+#### **`!atividade anexo`**: anexa um arquivo em uma mensagem.
+
 > Em relação aos **anexos**, há **duas maneiras** de adicioná-los:
 1. Diretamente na mensagem do comando de atividade, juntamente com os argumentos de matéria, prazo e descrição.
-2. Em um mensagem separada, utilizando a seguinte estrutura: `!atividade anexo`.
+2. Em um mensagem separada, utilizando a estrutura: `!atividade anexo`.
+
+(Obs.: Há uma limitação em relação aos anexos no Discord, em que só é possível enviar um anexo por mensagem.)
 
