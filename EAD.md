@@ -23,7 +23,7 @@ _(Obs.: O status padrão do link das aulas é `Indeterminado...`, ou seja, caso 
 > **!ead offset [valor em horas]:** é responsável por determinar offset de tempo do aviso de aulas. O padrão brasileiro é 0, porém, ao exportar o bot para a nuvem, este offset é de 3 horas.                                                                                                           
 Exemplo: `!ead offset 1` [neste caso, o offset seria de: 1 hora]
 
-> **!ead set [número da aula]:** determina o link da aula determinada segundo argumento, sendo, por exemplo, 1, a primeira aula                   
+> **!ead set [número da aula] [link]:** determina o link da aula determinada segundo argumento, sendo, por exemplo, 1, a primeira aula                   
 Exemplo: `!ead set 1 https://zoom.us/linkdaaula1.com`                                                                                            
 _(Obs.: A aula 5 é identificada como INTERVALO, ou seja, caso queira mudar os links específicos, ignore a 5a aula e continue a partir da sexta._
 
