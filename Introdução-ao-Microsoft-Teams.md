@@ -1,0 +1,16 @@
+# INTRODUÇÃO
+A ideia principal é facilitar a interação dos alunos da turma, a fim de mantê-los atualizados.
+Alguns dos principais objetivos são: 
+* Compartilhar arquivos de maneira eficaz e segura, como: atividades, comunicados e prints.
+* Comunicar-se de maneira rápida e prática
+* Colaboração de produção de arquivos de resumos, além da interação durante as aulas através da aplicação Microsoft Whiteboard
+
+***
+
+# COMO PARTICIPAR?
+Para manter a segurança dos participantes, a aprovação de participação é manual, o que pode causar eventuais atrasados na apuração.
+(a estimativa pode variar de horas até dias dependendo da preguiça do apurador 😊)
+### Para solicitar a participação o processo é o seguinte:
+1. Possuir uma conta do Discord e estar participando do servidor da turma ([Link do Servidor](https://discord.gg/vpJD7Ccqs6)) .
+2. Reagir a mensagem no Discord ou inserir o comando `**!teams**` em algum chat de texto do servidor.
+3. Responder às perguntas feitas pelo Botzinho em sua lista de mensagens diretas.
