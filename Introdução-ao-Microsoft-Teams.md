@@ -7,6 +7,10 @@ Alguns dos principais objetivos são:
 
 ***
 
+# PRÉ-REQUISITOS
+Para poder participar do grupo da turma são necessários alguns elementos para que o Microsoft Teams seja utilizado, sendo eles:
+1. 
+
 # COMO PARTICIPAR?
 Para manter a segurança dos participantes, a aprovação de participação é manual, o que pode causar eventuais atrasados na apuração.
 (a estimativa pode variar de horas até dias dependendo da preguiça do apurador 😊)
