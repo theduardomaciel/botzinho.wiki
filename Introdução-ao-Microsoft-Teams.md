@@ -1,5 +1,5 @@
 # INTRODUÇÃO
-A ideia principal é facilitar a interação dos alunos da turma, a fim de mantê-los atualizados.
+A ideia central do projeto é facilitar a interação dos alunos da turma, a fim de mantê-los atualizados.
 Alguns dos principais objetivos são: 
 * Compartilhar arquivos de maneira eficaz e segura, como: atividades, comunicados e prints.
 * Comunicar-se de maneira rápida e prática
@@ -19,4 +19,7 @@ Para manter a segurança dos participantes, a aprovação de participação é m
 ### Para solicitar a participação o processo é o seguinte:
 1. Possuir uma conta do Discord e estar participando do servidor da turma ([Link do Servidor](https://discord.gg/vpJD7Ccqs6)) .
 2. Reagir a mensagem no Discord ou inserir o comando `!teams` em algum chat de texto do servidor.
-3. Responder às perguntas feitas pelo Botzinho em sua lista de mensagens diretas.
+3. Responder às perguntas feitas pelo Botzinho em sua lista de mensagens diretas que incluem:
+     > Nome (completo caso haja outro aluno com o mesmo nome na turma)
+     > Endereço de e-mail provido pela conta gerada
+4. Concordar com as regras da comunidade para que caso você faça alguma besteira você possa ser culpado :)
