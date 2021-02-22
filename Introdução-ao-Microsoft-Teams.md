@@ -11,7 +11,7 @@ Alguns dos principais objetivos são:
 Para poder participar do grupo da turma são necessários alguns elementos para que o Microsoft Teams seja utilizado, sendo eles:
 1. **Possuir uma conta Office 365** provida pela Instituição Adventista de Ensino.
 _([EducAdventista](https://account.educadventista.org/home) - caso haja dúvida, visite a página de suporte do site)_
-2. **Inscrever-se no Office 365 Educacional** através do link a seguir: [https://www.microsoft.com/pt-br/education/products/office](https://www.microsoft.com/pt-br/education/products/office) para possuir acesso ao Microsoft Teams.
+2. **Inscrever-se no Office 365 Educacional** através do link a seguir: [https://www.microsoft.com/pt-br/education/products/office](https://www.microsoft.com/pt-br/education/products/office) inserindo seu e-mail gerado pela conta do Office 365 para possuir acesso ao Microsoft Teams.
 
 # COMO PARTICIPAR?
 Para manter a segurança dos participantes, a aprovação de participação é manual, o que pode causar eventuais atrasados na apuração.
