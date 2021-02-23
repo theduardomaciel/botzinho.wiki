@@ -20,6 +20,6 @@ Para manter a segurança dos participantes, a aprovação de participação é m
 1. Possuir uma conta do Discord e estar participando do servidor da turma ([Link do Servidor](https://discord.gg/vpJD7Ccqs6)) .
 2. Reagir ao emoji de cometa (☄️) na mensagem do Discord que lhe trouxe aqui ou inserir o comando `!teams` em algum chat de texto do servidor.
 3. Responder às perguntas feitas pelo Botzinho em sua lista de mensagens diretas que incluem:
-     > Nome (completo caso haja outro aluno com o mesmo nome na turma)
-     > Endereço de e-mail provido pela conta gerada
+     * > Nome (completo caso haja outro aluno com o mesmo nome na turma)
+     * > Endereço de e-mail provido pela conta gerada
 4. Concordar com as regras da comunidade para que caso você faça alguma besteira você possa ser culpado :)
